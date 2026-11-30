@@ -18154,6 +18154,11 @@
 "first_seen": "2026-10-01",
 "title": "Research Scientist Intern - Graphics - ML"
 },
+"8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516": {
+"company": "Micron Technology",
+"first_seen": "2026-11-30",
+"title": "Product Development AI Intern"
+},
 "8d755569-a3ce-460a-bafb-4e49b570a177": {
 "company": "The Home Depot",
 "first_seen": "2026-10-27",
@@ -20585,8 +20590,8 @@
 "title": "IT Back Office Co-op"
 },
 "_headers": {
-"bachelors": "2026-11-27",
-"grad": "2026-11-25",
+"bachelors": "2026-11-28",
+"grad": "2026-11-29",
 "newgrad": "2026-11-27"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
@@ -23573,6 +23578,11 @@
 "company": "Boeing",
 "first_seen": "2026-10-23",
 "title": "Entry-Level Software Engineer"
+},
+"b71d0248-c58c-4ea6-ac3f-a086a68eec41": {
+"company": "Meta",
+"first_seen": "2026-11-30",
+"title": "Research Scientist Intern - PyTorch On-Device - PhD"
 },
 "b730a995-0701-41d5-84f5-aa52b4735693": {
 "company": "CarGurus",
