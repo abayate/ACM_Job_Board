@@ -229,6 +229,11 @@
 "first_seen": "2026-10-26",
 "title": "Entry-Level Software Engineer-Developers"
 },
+"01be2107-628e-452c-8aaa-2e2adf5e2556": {
+"company": "WOOD Consulting Services",
+"first_seen": "2026-12-07",
+"title": "Software Engineer 0"
+},
 "01be8251-5ef7-4de0-b922-531b89fe891d": {
 "company": "Intercontinental Exchange",
 "first_seen": "2026-11-05",
@@ -273,11 +278,6 @@
 "company": "Live Nation Entertainment",
 "first_seen": "2026-11-30",
 "title": "Strategy and Analytics Intern"
-},
-"020d221e-9e1f-4ed0-9e98-add0f65d7c47": {
-"company": "Sigma Computing",
-"first_seen": "2026-10-07",
-"title": "Software Engineer Intern"
 },
 "02188847-698e-475f-b547-99379addbfe8": {
 "company": "Motorola Solutions",
@@ -503,11 +503,6 @@
 "company": "Northrop Grumman",
 "first_seen": "2026-11-03",
 "title": "Engineering Intern - Multiple Teams"
-},
-"03f21060-0f3b-4d8c-b3e7-d49a1584cbbf": {
-"company": "Invesco",
-"first_seen": "2026-10-04",
-"title": "Software Engineer - Strategy, Innovation & Planning"
 },
 "03f8a56e-38a4-4745-b22d-c05e504cbd5f": {
 "company": "Morningstar",
@@ -948,11 +943,6 @@
 "company": "Auburn University",
 "first_seen": "2026-11-13",
 "title": "Student Machine Learning Engineer Intern"
-},
-"06fc68bb-527a-4611-b8ca-117c9305d842": {
-"company": "Stifel",
-"first_seen": "2026-10-09",
-"title": "Developer \u2013 Credit Analytics"
 },
 "0706bb2f-8031-40cc-9e45-2952f9353f95": {
 "company": "Publicis Groupe",
@@ -1599,6 +1589,11 @@
 "first_seen": "2026-10-28",
 "title": "Web Developer Intern"
 },
+"0b9bc238-c2f8-4a21-bab3-763ddfe3d051": {
+"company": "Textron",
+"first_seen": "2026-12-07",
+"title": "Software Engineer 1 Intern"
+},
 "0ba6af67-d68e-4ee5-a744-439cb98c49ea": {
 "company": "Park National Bank",
 "first_seen": "2026-11-20",
@@ -1903,6 +1898,11 @@
 "company": "United Parcel Service",
 "first_seen": "2026-11-07",
 "title": "Summer Engineer Intern"
+},
+"0e0fdf41-a922-4b76-8eaf-6445d1277b48": {
+"company": "Together AI",
+"first_seen": "2026-12-07",
+"title": "Research Intern - Inference"
 },
 "0e1ea591-5cd9-421a-8dda-6c282f9025c0": {
 "company": "Genius AI",
@@ -2479,6 +2479,11 @@
 "first_seen": "2026-12-01",
 "title": "Junior Full Stack Developer"
 },
+"1332af85-c2e4-4da6-acae-d725ad35e07d": {
+"company": "Fiskars Group",
+"first_seen": "2026-12-07",
+"title": "R&D Early Career Program New Grad Trainee"
+},
 "133d545a-51bd-4c95-a80d-8f09d0bd21ba": {
 "company": "Paccar",
 "first_seen": "2026-10-26",
@@ -2628,11 +2633,6 @@
 "company": "Huntington Ingalls Industries",
 "first_seen": "2026-11-19",
 "title": "Software Engineer 1"
-},
-"14536234-60d9-4e3f-a4e0-395db39bd0ea": {
-"company": "Veeam Software",
-"first_seen": "2026-09-12",
-"title": "Customer Care AI Analyst Intern - Summer 2027"
 },
 "146e2884-2956-4a84-9f53-3abbc462c608": {
 "company": "Bracco",
@@ -3033,11 +3033,6 @@
 "company": "Netflix",
 "first_seen": "2026-08-29",
 "title": "Machine Learning Scientist Intern - AI"
-},
-"1748ecb3-9afd-4e60-a8c1-84278fc38f37": {
-"company": "Gemini",
-"first_seen": "2026-09-19",
-"title": "Software Engineer Intern"
 },
 "174afdd8-2e42-4a3a-a8f4-6b3f619da79c": {
 "company": "Hospital for Special Surgery",
@@ -3669,11 +3664,6 @@
 "first_seen": "2026-11-28",
 "title": "Systems Engineer Intern"
 },
-"1cd8b69a-cba6-4450-b07e-1c57ec86ecad": {
-"company": "Highmark Health",
-"first_seen": "2026-10-21",
-"title": "Evaluation Analytics Graduate Intern"
-},
 "1cd90716-dcb3-46ef-849c-5135d022f4dd": {
 "company": "NoGigiddy",
 "first_seen": "2026-10-30",
@@ -3988,11 +3978,6 @@
 "company": "Apple",
 "first_seen": "2026-09-11",
 "title": "CAD Automation and Mixed-Signal Simulation Engineer"
-},
-"1f2f92ef-4765-4730-b29c-a7f5dff8437a": {
-"company": "RTX",
-"first_seen": "2026-09-30",
-"title": "Systems Engineer 1"
 },
 "1f3302b8-c4f2-4812-a925-b3495df2d104": {
 "company": "TikTok",
@@ -4409,6 +4394,11 @@
 "first_seen": "2026-10-23",
 "title": "Associate Enterprise Integration Engineer"
 },
+"21f76679-87b7-432e-ac8d-3306603e1810": {
+"company": "Huntington Bancshares",
+"first_seen": "2026-12-07",
+"title": "Technology Delivery Analyst"
+},
 "21f8170a-4827-455a-adc2-63d5abc8f4b1": {
 "company": "American Bureau of Shipping",
 "first_seen": "2026-12-03",
@@ -4523,11 +4513,6 @@
 "company": "TikTok",
 "first_seen": "2026-12-05",
 "title": "Applied Scientist - Multiple Teams"
-},
-"22c7894f-b45d-4a2c-acf9-6b149c73474e": {
-"company": "Church & Dwight",
-"first_seen": "2026-09-18",
-"title": "AI Developer Co-op - Graduate Program"
 },
 "22ce9849-b0be-4484-be20-b79a507e2c6f": {
 "company": "StarTree",
@@ -6084,6 +6069,11 @@
 "first_seen": "2026-10-15",
 "title": "Researcher Intern - Coreai"
 },
+"2f81c247-0b75-4cad-993d-2d21a5e6eec6": {
+"company": "Third Wave Systems",
+"first_seen": "2026-12-07",
+"title": "Software Development Engineer"
+},
 "2f889d44-57d3-4ede-906e-ecf56eef67eb": {
 "company": "Tonic",
 "first_seen": "2026-11-10",
@@ -6418,11 +6408,6 @@
 "company": "TikTok",
 "first_seen": "2026-12-05",
 "title": "Machine Learning Engineer - E-Commerce Knowledge Graph"
-},
-"320e6968-10fc-43e7-9cda-ef3bd156161c": {
-"company": "Skydio",
-"first_seen": "2026-10-14",
-"title": "Manufacturing Software Engineer Intern"
 },
 "3233703b-70f4-4fd0-9bff-e8e8c935f40a": {
 "company": "Waymo",
@@ -7424,6 +7409,11 @@
 "first_seen": "2026-11-03",
 "title": "AI-Driven Vehicle Definition Intern"
 },
+"3a499f35-dbf0-43eb-a2d8-a648c25b5fff": {
+"company": "Data Systems Analysts",
+"first_seen": "2026-12-07",
+"title": "Critical Infrastructure Protection Engineer Co-op"
+},
 "3a509517-b97a-45ca-8f3a-dc7a5b9f434f": {
 "company": "CrowdStrike",
 "first_seen": "2026-11-28",
@@ -7658,6 +7648,11 @@
 "company": "Coinbase",
 "first_seen": "2026-09-12",
 "title": "Analytics Engineer Intern"
+},
+"3bb51d88-83db-4713-9144-9c6a62d6d226": {
+"company": "CACI",
+"first_seen": "2026-12-07",
+"title": "Early Career Spacecraft Data Services Web Software Developer"
 },
 "3bb608c1-4704-4fe1-a877-eaf540f90cc1": {
 "company": "Specter Aerospace",
@@ -8308,11 +8303,6 @@
 "company": "Hunt Oil Company",
 "first_seen": "2026-11-11",
 "title": "Application Developer Intern"
-},
-"40b99c31-78d9-4ae9-aff3-a7c300843b1c": {
-"company": "Clarios",
-"first_seen": "2026-09-12",
-"title": "Forward Deployed Engineer Intern - Summer 2027"
 },
 "40cf634e-92e6-4592-983b-7d2595222420": {
 "company": "Globus Medical",
@@ -9039,6 +9029,11 @@
 "first_seen": "2026-11-21",
 "title": "Research Intern - Climate Modeling"
 },
+"464ccc3f-81f5-4e38-b8ac-aeac069c2533": {
+"company": "Together AI",
+"first_seen": "2026-12-07",
+"title": "Research Intern - Model Shaping"
+},
 "464d4ec9-f20c-41a8-a77f-65db9bb46626": {
 "company": "Air",
 "first_seen": "2026-12-03",
@@ -9538,6 +9533,11 @@
 "company": "Engramme",
 "first_seen": "2026-11-04",
 "title": "Full-Stack Software Engineer Co-op Intern"
+},
+"4a6b1e5b-371e-4f5a-949e-53b8d1be68f7": {
+"company": "Microsoft",
+"first_seen": "2026-12-07",
+"title": "Product Manager"
 },
 "4a6c8dec-bbc4-43b8-a768-fbedfacf95d3": {
 "company": "Procter & Gamble",
@@ -10224,11 +10224,6 @@
 "first_seen": "2026-11-07",
 "title": "Frontend Engineer Intern"
 },
-"4f847646-e06d-4c5b-ae9c-e0697e6d3d7c": {
-"company": "University of Rochester",
-"first_seen": "2026-10-06",
-"title": "Data Entry Coordinator 2"
-},
 "4f856302-5fb4-4107-a203-d6af516b1220": {
 "company": "ByteDance",
 "first_seen": "2026-10-23",
@@ -10584,6 +10579,11 @@
 "first_seen": "2026-09-10",
 "title": "IT Engineering New Grad - Software, Platform, & Network"
 },
+"524e5078-ab78-42c8-b2a8-5f305bb03cd0": {
+"company": "Northrop Grumman",
+"first_seen": "2026-12-07",
+"title": "Associate Simulation Software Engineer / Simulation Software Engineer"
+},
 "527add68-88e5-4725-9db7-f6b3da95060a": {
 "company": "Osmo",
 "first_seen": "2026-10-23",
@@ -10722,6 +10722,11 @@
 "53a8204a-f36a-48a4-acc6-87134c891a73": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
+"title": "Software Engineer Intern"
+},
+"53b313c0-e04d-47d4-b27f-74f6bc7371ae": {
+"company": "OCLC",
+"first_seen": "2026-12-07",
 "title": "Software Engineer Intern"
 },
 "53b6fbdd-d9b3-4517-bc3c-b29a78168ebf": {
@@ -11579,11 +11584,6 @@
 "first_seen": "2026-10-28",
 "title": "Software Engineer Intern"
 },
-"5a7c2b4d-1df9-478c-b742-c98a38d125ee": {
-"company": "ONE Finance",
-"first_seen": "2026-09-22",
-"title": "AI Research Intern"
-},
 "5a7e17f4-362c-4058-b71e-788f7c61dbb0": {
 "company": "Blackhawk Network Holdings",
 "first_seen": "2026-11-05",
@@ -12353,11 +12353,6 @@
 "company": "Waymo",
 "first_seen": "2026-10-31",
 "title": "Research Scientist Intern"
-},
-"60174f6d-1cb4-49c4-93db-3cf3d5dc9382": {
-"company": "Arconic",
-"first_seen": "2026-09-24",
-"title": "Software Developer Intern"
 },
 "601997d3-10ff-480d-b969-07e2d092725a": {
 "company": "Blue Cross Blue Shield of Michigan",
@@ -13474,6 +13469,11 @@
 "first_seen": "2026-10-15",
 "title": "Machine Learning Research Intern"
 },
+"68caa801-ba48-4584-94dd-655e4aa29e97": {
+"company": "Microsoft",
+"first_seen": "2026-12-07",
+"title": "Software Engineer Intern - CoreAI"
+},
 "68d6c337-e1cb-4679-948a-7e186b4bef19": {
 "company": "Warner Music",
 "first_seen": "2026-11-22",
@@ -14013,11 +14013,6 @@
 "company": "Bedrock Robotics",
 "first_seen": "2026-10-13",
 "title": "Simulation Engineer Intern - Neural Rendering"
-},
-"6d124577-37f3-43dc-9f09-4adaf82dbdae": {
-"company": "Ancestry",
-"first_seen": "2026-09-12",
-"title": "Applied AI Science Co-op - Embedding models - Personalization"
 },
 "6d12bdd4-f0e3-4ced-9e3d-481bc829fb72": {
 "company": "COUNTRY Financial",
@@ -14629,6 +14624,11 @@
 "first_seen": "2026-11-28",
 "title": "Accounting AI Solution Engineer Intern"
 },
+"71d40ca7-1546-417c-8bf5-c360ac814bb0": {
+"company": "Together AI",
+"first_seen": "2026-12-07",
+"title": "Systems Research Engineer Intern - GPU Programming"
+},
 "71d51955-83c3-40f4-b49d-17df92603b43": {
 "company": "Microsoft",
 "first_seen": "2026-11-20",
@@ -15093,11 +15093,6 @@
 "company": "State Street",
 "first_seen": "2026-11-28",
 "title": "Software Engineer Intern"
-},
-"7567a1f5-cd87-43f3-bf93-c0dd70c9d6e3": {
-"company": "Tyson Foods",
-"first_seen": "2026-09-12",
-"title": "IT Product Owner 1"
 },
 "756f5acb-ee83-4d78-8f4b-7cbbdaff4b18": {
 "company": "Thoughtworks",
@@ -16279,11 +16274,6 @@
 "first_seen": "2026-09-12",
 "title": "Software Engineer Intern - Summer or Winter"
 },
-"7e94c6d9-c88c-4d70-8bd0-51a2cc801485": {
-"company": "Iridium Communications",
-"first_seen": "2026-09-30",
-"title": "Software Engineering Intern"
-},
 "7e94f4c1-747f-4996-aae7-d0497275bee8": {
 "company": "General Dynamics Mission Systems",
 "first_seen": "2026-12-04",
@@ -16734,11 +16724,6 @@
 "first_seen": "2026-11-05",
 "title": "AI Engineer"
 },
-"81f6a6a0-ca1b-4a27-aafa-49735204bc0e": {
-"company": "LSEG",
-"first_seen": "2026-10-14",
-"title": "Software Engineer Intern"
-},
 "81f7768f-10a0-4ecd-bed1-3e66d96f5cdb": {
 "company": "APEX Analytix",
 "first_seen": "2026-09-16",
@@ -16808,6 +16793,11 @@
 "company": "Northrop Grumman",
 "first_seen": "2026-10-28",
 "title": "Associate Software Engineer"
+},
+"827c2160-c27c-4807-91b1-d9846d4bcbdf": {
+"company": "KBP Brands",
+"first_seen": "2026-12-07",
+"title": "Associate Business System Analyst"
 },
 "827ccc8c-5daf-4ca9-90a9-badca54261a8": {
 "company": "General Motors",
@@ -17304,6 +17294,11 @@
 "first_seen": "2026-12-03",
 "title": "Software Engineer - Starlink Aviation"
 },
+"86598ad9-7f25-4fd3-8f03-29fd31278433": {
+"company": "KLA",
+"first_seen": "2026-12-07",
+"title": "AI and Machine Learning Engineering Intern - Multiple Teams"
+},
 "865a11a8-4b8f-4167-99a1-2b819a80bdf2": {
 "company": "Waymo",
 "first_seen": "2026-09-26",
@@ -17313,11 +17308,6 @@
 "company": "NVIDIA",
 "first_seen": "2026-11-28",
 "title": "Product Management MBA Intern - GenAI Data Strategy"
-},
-"865bf71e-5c86-49eb-a0c8-9f04b6ed9aeb": {
-"company": "Interdigital",
-"first_seen": "2026-10-03",
-"title": "Research Engineer - 6G AI-Enabled Systems and Testbeds"
 },
 "8664b073-447b-46b0-82d0-fb4537c28015": {
 "company": "Toyota Research Institute",
@@ -19039,11 +19029,6 @@
 "first_seen": "2026-11-17",
 "title": "Data Intern"
 },
-"92fe6d6b-6590-49b9-aa41-bb0f877535d9": {
-"company": "Tesla",
-"first_seen": "2026-09-12",
-"title": "Data Engineer Intern - Fleet Analytics"
-},
 "930d3a8d-8b5a-4a93-8042-36c829121162": {
 "company": "Skyworks",
 "first_seen": "2026-12-06",
@@ -19208,11 +19193,6 @@
 "company": "Pennsylvania State University",
 "first_seen": "2026-10-29",
 "title": "Electoral Reform Research Assistant Intern"
-},
-"941e3fee-accd-4e6d-9123-561edd7554a4": {
-"company": "Akamai Technologies",
-"first_seen": "2026-10-22",
-"title": "Software Engineer 1"
 },
 "94216abb-4765-4f03-a928-739582ae52c6": {
 "company": "Woolpert",
@@ -19809,6 +19789,11 @@
 "first_seen": "2026-09-12",
 "title": "Software Engineer Intern - Relational Database"
 },
+"98c52b10-5a18-475e-8099-dddfecd2b2ba": {
+"company": "OCLC",
+"first_seen": "2026-12-07",
+"title": "Software Engineer Intern"
+},
 "98ce5fc8-fad6-4ac4-84a5-d3d8f7abf1f6": {
 "company": "ByteDance",
 "first_seen": "2026-08-15",
@@ -20153,11 +20138,6 @@
 "company": "Anduril",
 "first_seen": "2026-10-22",
 "title": "Business Operations Engineer Co-op"
-},
-"9b938727-59f8-45b6-a22a-cb7aee082355": {
-"company": "Louisiana Blue",
-"first_seen": "2026-09-16",
-"title": "Value Based Operations Analyst Intern - Spring 2027"
 },
 "9b9456d9-4ae4-40b5-b658-deb0296a8d68": {
 "company": "Publicis Groupe",
@@ -20534,6 +20514,11 @@
 "first_seen": "2026-11-10",
 "title": "Student Developer & Data Analyst"
 },
+"9ea1aed1-67ca-428e-af53-2a7a4c8636cb": {
+"company": "CoStar Group",
+"first_seen": "2026-12-07",
+"title": "Product Intern"
+},
 "9eb0a529-9a11-44bb-bb6c-30ea0be8b529": {
 "company": "Syngenta Group",
 "first_seen": "2026-10-06",
@@ -20685,9 +20670,9 @@
 "title": "IT Back Office Co-op"
 },
 "_headers": {
-"bachelors": "2026-12-06",
-"grad": "2026-12-05",
-"newgrad": "2026-12-06"
+"bachelors": "2026-12-07",
+"grad": "2026-12-06",
+"newgrad": "2026-12-07"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
 "company": "IDeaS",
@@ -20929,11 +20914,6 @@
 "first_seen": "2026-12-03",
 "title": "Technology Innovation Intern"
 },
-"a1c4c9f3-d62d-413d-937e-97b35075c9c6": {
-"company": "RTX",
-"first_seen": "2026-09-12",
-"title": "Systems Co-op"
-},
 "a1c55b73-73c9-45c2-955d-be598673876c": {
 "company": "Microsoft",
 "first_seen": "2026-10-14",
@@ -20968,6 +20948,11 @@
 "company": "Piedmont Airlines",
 "first_seen": "2026-11-13",
 "title": "Safety Data Analytics Intern"
+},
+"a205b1c1-7868-488e-a537-af133025b629": {
+"company": "Microsoft",
+"first_seen": "2026-12-07",
+"title": "Software Engineering - CoreAI"
 },
 "a20fbd72-eae4-4051-ae1c-a1b21340ed3f": {
 "company": "Welo Global",
@@ -21113,11 +21098,6 @@
 "company": "McDonald's",
 "first_seen": "2026-11-11",
 "title": "Software Engineer Intern"
-},
-"a3488e6f-c542-4279-9aef-97a3f424a008": {
-"company": "RTX",
-"first_seen": "2026-10-04",
-"title": "Research Software Engineer 1"
 },
 "a348f430-8877-4f7b-808d-c796838b0655": {
 "company": "PMG",
@@ -21779,6 +21759,11 @@
 "first_seen": "2026-09-17",
 "title": "Supply Chain Intern - Data Analytics & AI"
 },
+"a8e38e7b-c8c9-405e-9dbb-f7d1e708a65f": {
+"company": "Huntington Bancshares",
+"first_seen": "2026-12-07",
+"title": "Technology Delivery Analyst"
+},
 "a8fce259-7cd2-44ea-a7ab-787260c1308e": {
 "company": "Vanguard",
 "first_seen": "2026-08-21",
@@ -22168,11 +22153,6 @@
 "company": "ServiceNow",
 "first_seen": "2026-11-17",
 "title": "Inbound Product Manager Intern"
-},
-"abedfbfb-5d56-4e56-a4bc-2ce1b5424f8d": {
-"company": "Abridge",
-"first_seen": "2026-10-16",
-"title": "Member of Technical Staff Intern"
 },
 "abf26402-60f0-4129-a75c-24adec9f205b": {
 "company": "Howmet Aerospace",
@@ -23058,11 +23038,6 @@
 "company": "Centurum",
 "first_seen": "2026-11-20",
 "title": "Data Scientist 1 - Satellite Communications"
-},
-"b29f7462-630f-4a75-8dca-924bcd83bd11": {
-"company": "Sigma Computing",
-"first_seen": "2026-10-07",
-"title": "Software Engineer Intern - Summer 2027"
 },
 "b2ae7df2-19b2-4b1f-b53d-3f87939f8ed2": {
 "company": "Resonetics",
@@ -24349,11 +24324,6 @@
 "first_seen": "2026-08-25",
 "title": "Product Management Intern - Oils & Lubricants"
 },
-"bbe59360-d6e5-4189-9126-da097b9c93c6": {
-"company": "RTX",
-"first_seen": "2026-09-20",
-"title": "Software Engineer Intern"
-},
 "bbe96f6d-50a4-4756-9cab-adf7273794e6": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -24914,11 +24884,6 @@
 "first_seen": "2026-12-06",
 "title": "Software Engineer Intern"
 },
-"c09501b3-944d-4fa2-a12b-031be140f633": {
-"company": "IMC Trading",
-"first_seen": "2026-09-24",
-"title": "Hardware Machine Learning PhD Research Intern"
-},
 "c0aed789-49bb-4850-9de6-09203a4e1a7a": {
 "company": "Bosch Home Comfort",
 "first_seen": "2026-12-03",
@@ -25329,6 +25294,11 @@
 "first_seen": "2026-10-27",
 "title": "AI Engineer Intern"
 },
+"c44d5bae-3113-405a-844d-b54205f48458": {
+"company": "Together AI",
+"first_seen": "2026-12-07",
+"title": "Research Intern - Frontier Agents"
+},
 "c450cc08-41d9-4962-8cd7-b3c88ec70334": {
 "company": "Marvell",
 "first_seen": "2026-11-28",
@@ -25683,6 +25653,11 @@
 "company": "Cintas",
 "first_seen": "2026-11-13",
 "title": "IT OT Software Engineer Intern"
+},
+"c751ffe5-8fde-4dba-b733-68eb474d0e66": {
+"company": "RAVE Aerospace",
+"first_seen": "2026-12-07",
+"title": "Engineering Analytics Intern"
 },
 "c7559700-6781-4dfa-9c72-fba7cfd1ce27": {
 "company": "Allen Control Systems",
@@ -27164,11 +27139,6 @@
 "first_seen": "2026-12-05",
 "title": "Machine Learning Scientist Graduate - Trust and Safety"
 },
-"d319db60-64c2-4a94-beea-d04c632e1d91": {
-"company": "Akima",
-"first_seen": "2026-10-09",
-"title": "Unity Game Developer"
-},
 "d337ad61-4c1c-4053-bb47-f4ad059d81c8": {
 "company": "RTX",
 "first_seen": "2026-11-12",
@@ -28119,11 +28089,6 @@
 "first_seen": "2026-11-28",
 "title": "Software Engineer/Developer 1"
 },
-"da6c09b8-173d-4c72-bf85-472ace81bd4b": {
-"company": "Tesla",
-"first_seen": "2026-09-12",
-"title": "Content Integration Engineer Intern - Vehicle Firmware"
-},
 "da79a98f-4b0b-4c9d-b32d-5a8de230fbec": {
 "company": "Omnicom Group",
 "first_seen": "2026-11-10",
@@ -28348,11 +28313,6 @@
 "company": "Nissan Global",
 "first_seen": "2026-10-08",
 "title": "Product Planning Intern"
-},
-"dc12ad6e-94a3-4674-995b-d23b3b5013e8": {
-"company": "CoStar Group",
-"first_seen": "2026-10-14",
-"title": "Product Intern"
 },
 "dc225990-b400-400e-a1e3-c5d7dadb10f2": {
 "company": "First Citizens BancShares",
@@ -28628,11 +28588,6 @@
 "company": "Raydar",
 "first_seen": "2026-10-29",
 "title": "Research Engineer"
-},
-"de308300-adab-4771-916f-fb126c60ad40": {
-"company": "Textron",
-"first_seen": "2026-10-22",
-"title": "Autonomy Engineer Intern - Air Systems"
 },
 "de413639-c1d4-4d67-91c6-800f92bfe49b": {
 "company": "Amazon",
@@ -29058,6 +29013,11 @@
 "company": "ByteDance",
 "first_seen": "2026-08-15",
 "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark"
+},
+"e25f0ff0-93f0-4496-a1b9-21a761e1704e": {
+"company": "OCLC",
+"first_seen": "2026-12-07",
+"title": "Software Engineer Intern"
 },
 "e269fc40-0943-4e09-bb96-e5d7ecdffddc": {
 "company": "Boeing",
@@ -30164,6 +30124,11 @@
 "first_seen": "2026-12-05",
 "title": "Software Engineer Graduate - Global E-commerce-Search - 2027 Start"
 },
+"ea1bbfe6-0081-4ff9-b252-d0a9e9211e4b": {
+"company": "Booz Allen",
+"first_seen": "2026-12-07",
+"title": "Quantum Computing Research Intern - University"
+},
 "ea1d2e68-6b46-4d69-817a-c5ae496ba6d4": {
 "company": "General Motors",
 "first_seen": "2026-11-10",
@@ -30999,6 +30964,11 @@
 "first_seen": "2026-10-23",
 "title": "Intelligence Analyst"
 },
+"f0382436-0267-450a-acc3-09c6a7127964": {
+"company": "Merck",
+"first_seen": "2026-12-07",
+"title": "Software Engineering Specialist"
+},
 "f040379e-c118-4f37-83a8-5a73faa7b40b": {
 "company": "Microsoft",
 "first_seen": "2026-10-23",
@@ -31318,11 +31288,6 @@
 "company": "Nike",
 "first_seen": "2026-12-05",
 "title": "Software Engineer 1 - CP&I"
-},
-"f2a0d97d-1b21-482a-a6ec-72d3376e8a59": {
-"company": "Planview",
-"first_seen": "2026-10-16",
-"title": "Software Engineer 1"
 },
 "f2aef99d-5325-4d85-b025-b5d38d673a4a": {
 "company": "ByteDance",
@@ -31818,6 +31783,11 @@
 "company": "Medical Mutual of Ohio",
 "first_seen": "2026-11-21",
 "title": "Sales Reporting Analyst"
+},
+"f62f44db-1bc9-4f81-9a67-eb12d2f6a363": {
+"company": "KLA",
+"first_seen": "2026-12-07",
+"title": "AI and Machine Learning Engineering Intern - Multiple Teams"
 },
 "f633b964-2b4e-4cc9-909b-0de4e42c4cc6": {
 "company": "Shield AI",
