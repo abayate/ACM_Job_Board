@@ -6324,11 +6324,6 @@
 "first_seen": "2026-10-06",
 "title": "Member of Technical Staff Intern"
 },
-"32fb0fec-1af6-42ec-a08e-3b5f1086976f": {
-"company": "RoboForce",
-"first_seen": "2026-09-23",
-"title": "Data Collection Operator"
-},
 "33059be7-760d-4131-bd17-08a144216469": {
 "company": "Genentech",
 "first_seen": "2026-12-18",
@@ -13853,6 +13848,11 @@
 "company": "Hewlett Packard Enterprise",
 "first_seen": "2026-10-21",
 "title": "Embedded Software Engineer Intern"
+},
+"6e53b9de-07c4-4545-b612-707fca641b88": {
+"company": "Tencent",
+"first_seen": "2026-12-19",
+"title": "Game Research & Development Intern - Engine Research"
 },
 "6e6388d0-914c-40fa-bd4f-e230ef373e8d": {
 "company": "National Laboratory of the Rockies",
@@ -23939,6 +23939,11 @@
 "first_seen": "2026-11-16",
 "title": "AI Engineer Intern - Generative & Agentic AI"
 },
+"ba133a6e-7d68-423a-a0ab-6235909272c2": {
+"company": "Tencent",
+"first_seen": "2026-12-19",
+"title": "Game Research & Development Intern - Engine Research"
+},
 "ba178d6f-1d3e-46f4-a920-876f0b880c8d": {
 "company": "SingleStore",
 "first_seen": "2026-09-16",
@@ -30239,6 +30244,11 @@
 "first_seen": "2026-10-06",
 "title": "New Analyst - Engineering"
 },
+"ebfbd4aa-1575-4433-ae61-19d71eac1f5d": {
+"company": "Tencent",
+"first_seen": "2026-12-19",
+"title": "Game Research & Development Intern - Engine Research"
+},
 "ebfd24b8-23b2-49f1-9654-01f9424299af": {
 "company": "GRVTY",
 "first_seen": "2026-12-09",
@@ -32133,6 +32143,11 @@
 "company": "Northwestern Medicine",
 "first_seen": "2026-12-18",
 "title": "Analytics Support Analyst"
+},
+"f975268a-bc73-4167-8e73-024443cbc1f2": {
+"company": "Tencent",
+"first_seen": "2026-12-19",
+"title": "Game Research & Development Intern - Engine Research"
 },
 "f9783cfd-0933-41da-8102-1c15ae7d9c3c": {
 "company": "TikTok",
