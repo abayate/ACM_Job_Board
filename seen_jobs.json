@@ -4379,11 +4379,6 @@
 "first_seen": "2026-12-10",
 "title": "Business Data Reporting and Analytics Intern"
 },
-"2254ac53-779c-4e35-af27-c955600704ba": {
-"company": "The Boeing Company",
-"first_seen": "2026-10-23",
-"title": "Associate Software Engineer"
-},
 "225c22df-3a83-4e1c-b45a-267e63f7f51c": {
 "company": "Fortegra",
 "first_seen": "2026-12-18",
@@ -5008,6 +5003,11 @@
 "company": "Nooks",
 "first_seen": "2026-11-04",
 "title": "Software Engineer"
+},
+"27f7972c-6c75-4105-bd5b-ad5e7966c324": {
+"company": "GE Vernova",
+"first_seen": "2026-12-19",
+"title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi"
 },
 "2800fc16-c3a8-41ad-a36d-d60bc2c68380": {
 "company": "Semgrep",
@@ -5853,11 +5853,6 @@
 "company": "GenMD",
 "first_seen": "2026-11-03",
 "title": "Member of Technical Staff Intern - Applied AI"
-},
-"2f809092-b7fc-460f-a4e3-0bb90bdac60b": {
-"company": "Microsoft",
-"first_seen": "2026-10-15",
-"title": "Researcher Intern - Coreai"
 },
 "2f81c247-0b75-4cad-993d-2d21a5e6eec6": {
 "company": "Third Wave Systems",
@@ -8113,6 +8108,11 @@
 "company": "Medpace",
 "first_seen": "2026-12-14",
 "title": "Data Engineer Intern"
+},
+"40567fbf-36f0-4cc9-95bc-0a0c5bd62b5b": {
+"company": "JP Morgan Chase",
+"first_seen": "2026-12-19",
+"title": "Public Finance Analyst - Digital Products"
 },
 "4060f153-ab15-44d4-9f86-1bf555dbf0f7": {
 "company": "The Home Depot",
@@ -16149,6 +16149,11 @@
 "first_seen": "2026-11-21",
 "title": "Associate Application Developer"
 },
+"7fceecb7-8049-4f56-b545-8ac2de8c8235": {
+"company": "GE Vernova",
+"first_seen": "2026-12-19",
+"title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi"
+},
 "7fdf2de6-75ca-4715-8764-720c7cc52695": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -16423,6 +16428,11 @@
 "company": "Gauntlet Networks",
 "first_seen": "2026-12-17",
 "title": "Software Engineer \u2013 Early Career"
+},
+"81ff5e49-75e0-4fad-9011-3c8dc942fe8a": {
+"company": "Dick's Sporting Goods",
+"first_seen": "2026-12-19",
+"title": "Retail Analytics Intern - Corporate Internship"
 },
 "82085b93-5be2-47e5-9fb1-ca777476850b": {
 "company": "ASRC Federal",
@@ -17158,6 +17168,11 @@
 "company": "Prosper Global",
 "first_seen": "2026-12-18",
 "title": "Geospatial Analytics & Mapping Intern"
+},
+"87799173-7076-48ee-9f17-760013907e8f": {
+"company": "CharterUP",
+"first_seen": "2026-12-19",
+"title": "Data Analyst"
 },
 "8792f8fc-c03b-4d00-b3d0-5f0d77ea839c": {
 "company": "Panasonic Holdings",
@@ -20420,9 +20435,9 @@
 "title": "IT Back Office Co-op"
 },
 "_headers": {
-"bachelors": "2026-12-18",
+"bachelors": "2026-12-19",
 "grad": "2026-12-18",
-"newgrad": "2026-12-18"
+"newgrad": "2026-12-19"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
 "company": "IDeaS",
@@ -20438,6 +20453,11 @@
 "company": "Philips",
 "first_seen": "2026-12-06",
 "title": "MBA Marketing Intern"
+},
+"a01b6daa-fc16-4e66-891f-ca5ed57862c4": {
+"company": "Tesla",
+"first_seen": "2026-12-19",
+"title": "Data Engineer Intern - Fleet Data, Self-Driving"
 },
 "a026ff30-a5ad-47ea-af68-2534019944e3": {
 "company": "RTX",
@@ -25224,6 +25244,11 @@
 "first_seen": "2026-11-05",
 "title": "Data Validation Specialist"
 },
+"c50f8113-f8bd-4266-889a-e07717669d69": {
+"company": "Zoox",
+"first_seen": "2026-12-19",
+"title": "Process Improvement Intern - Customer Support"
+},
 "c5138e81-eb36-45f4-8460-5c616a7abbf5": {
 "company": "Amazon",
 "first_seen": "2026-10-31",
@@ -25773,6 +25798,11 @@
 "company": "Centerstone",
 "first_seen": "2026-12-06",
 "title": "Bachelor Level Intern"
+},
+"c9493f89-1c40-4684-9275-70da7b4765a6": {
+"company": "STR",
+"first_seen": "2026-12-19",
+"title": "Software Engineer"
 },
 "c94d843b-6831-4906-8af6-9b2f52f8c06f": {
 "company": "Susquehanna International Group",
@@ -27233,6 +27263,11 @@
 "company": "Cooper Norcross Health",
 "first_seen": "2026-11-05",
 "title": "Reporting and Analytics Developer"
+},
+"d47aed2b-a792-486b-be48-a1105a9843bd": {
+"company": "General Dynamics Information Technology",
+"first_seen": "2026-12-19",
+"title": "AI Engineer Associate"
 },
 "d47ede8f-37c5-4006-b5ca-7d2bda93c746": {
 "company": "CAE",
@@ -28933,11 +28968,6 @@
 "company": "Skyworks",
 "first_seen": "2026-12-06",
 "title": "Software Engineer Intern"
-},
-"e2dbbfb0-5164-4098-99ba-6fc554978c24": {
-"company": "Bridger",
-"first_seen": "2026-08-15",
-"title": "Early Career Product Engineer"
 },
 "e2e530e2-ab90-45f9-976f-41287cf6edcc": {
 "company": "GE Vernova",
