@@ -6959,6 +6959,11 @@
 "first_seen": "2026-12-06",
 "title": "Sales Analytics Intern"
 },
+"385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9": {
+"company": "Oracle",
+"first_seen": "2026-12-20",
+"title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2"
+},
 "386eea05-38ba-4027-a00c-db6142e6b382": {
 "company": "Orange County Transportation Authority",
 "first_seen": "2026-11-12",
@@ -15079,6 +15084,11 @@
 "first_seen": "2026-10-23",
 "title": "Data Analytics & Data Science Intern"
 },
+"78f3a2ae-f3f0-46b2-b702-483c27e0ef27": {
+"company": "Gartner",
+"first_seen": "2026-12-20",
+"title": "Associate Data Analyst"
+},
 "78f881bd-6ece-4393-aaf1-e81fd8596d88": {
 "company": "General Dynamics Mission Systems",
 "first_seen": "2026-11-10",
@@ -20237,7 +20247,7 @@
 "_headers": {
 "bachelors": "2026-12-19",
 "grad": "2026-12-18",
-"newgrad": "2026-12-19"
+"newgrad": "2026-12-20"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
 "company": "IDeaS",
