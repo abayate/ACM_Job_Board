@@ -9689,11 +9689,6 @@
 "first_seen": "2026-09-18",
 "title": "Product Marketing Data Analyst Intern"
 },
-"4e7bed4b-bbbd-4f36-8fc2-7ff81a13603d": {
-"company": "Allegion",
-"first_seen": "2026-10-30",
-"title": "Software Systems Engineer"
-},
 "4eaf54ce-974c-4b66-bd79-a8cec622049c": {
 "company": "Honeywell",
 "first_seen": "2026-12-05",
@@ -12249,6 +12244,11 @@
 "first_seen": "2026-12-11",
 "title": "AI Intern"
 },
+"6394e734-b8c7-4b0c-a130-8ae9f99b46b1": {
+"company": "Bosch Home Comfort",
+"first_seen": "2026-12-22",
+"title": "Software Engineer Intern - Agentic AI Platform"
+},
 "63970f55-2895-4677-bbdc-dc2ef76eff5b": {
 "company": "Vertiv",
 "first_seen": "2026-09-12",
@@ -13584,11 +13584,6 @@
 "first_seen": "2026-11-25",
 "title": "Computer Programmer Level 1"
 },
-"6ef197b4-1ae6-4a42-a81e-80e6283959fd": {
-"company": "Lowe's",
-"first_seen": "2026-10-08",
-"title": "PRO Services Reporting Intern"
-},
 "6ef65b3e-529f-48bb-af67-4e9f1f51bfbd": {
 "company": "Bags",
 "first_seen": "2026-10-28",
@@ -14048,11 +14043,6 @@
 "company": "Skyworks",
 "first_seen": "2026-12-06",
 "title": "Product Management Intern"
-},
-"724cfd0a-0c28-4024-afca-e16e48afad7b": {
-"company": "Watts Water",
-"first_seen": "2026-10-23",
-"title": "Strategic Marketing Intern - Analytics & Segmentation"
 },
 "72635ca5-7671-4247-990f-073794efc4b0": {
 "company": "PNC Financial Services",
@@ -15023,11 +15013,6 @@
 "company": "TikTok",
 "first_seen": "2026-12-05",
 "title": "Machine Learning Engineer Graduate - E-Commerce Governance - PhD"
-},
-"7a4c54a2-858e-4678-90f3-93bba7644c52": {
-"company": "Thrivent",
-"first_seen": "2026-09-29",
-"title": "Application Engineer Intern - Investments"
 },
 "7a6ba84c-203d-4684-8881-2c55fb2cbb44": {
 "company": "DocuSign",
@@ -18214,6 +18199,11 @@
 "first_seen": "2026-12-05",
 "title": "Client Success Analytics Intern"
 },
+"924f239e-146a-437f-9fcc-d80a84a03c7e": {
+"company": "Wawa",
+"first_seen": "2026-12-22",
+"title": "Business Insights and Analytics Intern"
+},
 "926eb7dd-2e96-43cb-ba4e-8098af3f4cc6": {
 "company": "Tenaska",
 "first_seen": "2026-12-01",
@@ -19900,9 +19890,9 @@
 "title": "IT Back Office Co-op"
 },
 "_headers": {
-"bachelors": "2026-12-21",
+"bachelors": "2026-12-22",
 "grad": "2026-12-21",
-"newgrad": "2026-12-21"
+"newgrad": "2026-12-22"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
 "company": "IDeaS",
@@ -22813,6 +22803,11 @@
 "company": "TikTok",
 "first_seen": "2026-12-05",
 "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce"
+},
+"b6461bf5-c633-4ae8-9f43-d3867628531b": {
+"company": "PNC Financial Services",
+"first_seen": "2026-12-22",
+"title": "Technology Undergraduate Intern"
 },
 "b65ac50b-2392-426a-b4d6-9ab44f279396": {
 "company": "Intercontinental Exchange",
@@ -28204,6 +28199,11 @@
 "first_seen": "2026-12-06",
 "title": "Systems Development Engineer 1"
 },
+"e35d18ac-e509-451b-a45c-0f855f65e5ba": {
+"company": "NVIDIA",
+"first_seen": "2026-12-22",
+"title": "System Software Engineer New Grad"
+},
 "e36215ee-22f4-4838-820e-3fb56c3da112": {
 "company": "ICONIQ Capital",
 "first_seen": "2026-11-27",
@@ -30289,11 +30289,6 @@
 "first_seen": "2026-12-04",
 "title": "Research Scientist Intern - Agentic Robot Policy"
 },
-"f2d96d04-27a3-470a-a0c3-7a3c8e65528e": {
-"company": "Ambral",
-"first_seen": "2026-08-18",
-"title": "Member of Technical Staff New Grad"
-},
 "f2e42b05-e4fb-470d-8603-248ae56f24a2": {
 "company": "Genentech",
 "first_seen": "2026-11-29",
@@ -30308,6 +30303,11 @@
 "company": "Amazon",
 "first_seen": "2026-12-09",
 "title": "Software Engineer Intern"
+},
+"f2f4378d-6e3b-41f9-8bca-82e008f46022": {
+"company": "Mindy Support",
+"first_seen": "2026-12-22",
+"title": "Data Annotator / Reviewer - Aerial Drone Imagery"
 },
 "f2f72f52-8cb1-435f-8aaf-e674750e8315": {
 "company": "Varsity Brands",
