@@ -334,11 +334,6 @@
 "first_seen": "2026-11-06",
 "title": "Software Development Engineer \u2013 Early Career"
 },
-"02f8a929-c160-48c2-818b-cebd23779a18": {
-"company": "CACI",
-"first_seen": "2026-09-29",
-"title": "Software Engineer Intern"
-},
 "03022a61-b516-4ee6-87d5-7cee0f290ac2": {
 "company": "Momentive",
 "first_seen": "2026-12-14",
@@ -3314,6 +3309,11 @@
 "first_seen": "2026-11-19",
 "title": "Junior Machine Learning Engineer"
 },
+"1aed3017-5705-4524-a1c8-62c4ef3f9685": {
+"company": "Nokia Federal Solutions",
+"first_seen": "2026-12-23",
+"title": "Software Engineer 1 - AI/ML"
+},
 "1af6d019-39ec-4e27-bd19-9cf1529cebdc": {
 "company": "Seagate Technology",
 "first_seen": "2026-12-22",
@@ -5169,6 +5169,11 @@
 "first_seen": "2026-12-06",
 "title": "Data Scientist Graduate - Product"
 },
+"2a67fd79-f2d6-4631-b700-19f70e2cba65": {
+"company": "Tencent",
+"first_seen": "2026-12-23",
+"title": "Researcher Intern"
+},
 "2a73325d-65d5-47b9-9940-62b83db0050f": {
 "company": "BAE Systems",
 "first_seen": "2026-09-08",
@@ -6088,6 +6093,11 @@
 "company": "Apple",
 "first_seen": "2026-12-17",
 "title": "AI/ML Resident - Multimodal Intelligence"
+},
+"31e30d79-8c4b-404d-8446-479d9c7ef258": {
+"company": "Honda",
+"first_seen": "2026-12-23",
+"title": "Information Technology/Data Analytics Co-op Intern"
 },
 "31e519e5-0135-4f6f-960f-fa5f6fea660d": {
 "company": "Fuku",
@@ -7314,6 +7324,11 @@
 "first_seen": "2026-12-07",
 "title": "Early Career Spacecraft Data Services Web Software Developer"
 },
+"3bb9d1f0-efc9-44ab-8adb-f47d192cad84": {
+"company": "Aflac",
+"first_seen": "2026-12-23",
+"title": "IT Data Engineer 1 - AI/LLM"
+},
 "3bd2d84e-91bd-4fff-98d3-0336ba44f6d0": {
 "company": "Microsoft",
 "first_seen": "2026-10-13",
@@ -8478,6 +8493,11 @@
 "company": "Lawrence Berkeley National Laboratory",
 "first_seen": "2026-12-12",
 "title": "Environmental Data Management Student Assistant Intern"
+},
+"44b4c193-6f2d-46bf-bc00-a6f5740683fc": {
+"company": "Argonne National Laboratory",
+"first_seen": "2026-12-23",
+"title": "Assistant Software Engineer - Data Systems"
 },
 "44bbc1d3-8c83-49c5-8e38-bef2899510b6": {
 "company": "GAI Consultants",
@@ -13664,6 +13684,11 @@
 "first_seen": "2026-12-17",
 "title": "Product Management Intern"
 },
+"7000d1c2-04f0-43d2-937f-4bc88f9e958d": {
+"company": "CACI",
+"first_seen": "2026-12-23",
+"title": "Configuration Control/Data Management Co-op - Spring & Summer 2027"
+},
 "7006ad37-95b3-4932-923d-e8cfc62efd7c": {
 "company": "LG Electronics",
 "first_seen": "2026-11-13",
@@ -13698,6 +13723,11 @@
 "company": "FedWriters",
 "first_seen": "2026-11-05",
 "title": "Data Engineer"
+},
+"7054a4f7-debc-4bd9-90c1-4aa94588b98f": {
+"company": "Tencent",
+"first_seen": "2026-12-23",
+"title": "Researcher Intern"
 },
 "70557434-b7bd-444b-9ab3-93a161ec0253": {
 "company": "NVIDIA",
@@ -13873,11 +13903,6 @@
 "company": "Tactile Medical",
 "first_seen": "2026-12-05",
 "title": "Salesforce Software Engineer Intern"
-},
-"71921694-6090-4a12-af16-6e95203596a0": {
-"company": "KLA",
-"first_seen": "2026-10-08",
-"title": "Applications Development Engineer Intern"
 },
 "71a89962-b7c5-40b6-ae48-a75a03382ec2": {
 "company": "Federal Home Loan Bank of Indianapolis",
@@ -16019,6 +16044,11 @@
 "first_seen": "2026-09-12",
 "title": "Software Development Intern"
 },
+"82de73f2-2156-4192-b53f-44970cc9da4c": {
+"company": "Immersion Consulting",
+"first_seen": "2026-12-23",
+"title": "Analyst \u2013 Junior Software Engineer"
+},
 "82e09811-c21f-4f33-87de-90a940f52865": {
 "company": "Federal Home Loan Bank of Dallas",
 "first_seen": "2026-11-13",
@@ -16333,6 +16363,11 @@
 "company": "CareSource",
 "first_seen": "2026-11-13",
 "title": "Summer Internship Program \u2013 Provider Analytics AI Intern"
+},
+"858cc8e0-9d59-420c-83fa-7b2401761216": {
+"company": "SPS Commerce",
+"first_seen": "2026-12-23",
+"title": "Software Engineer Intern"
 },
 "8593e14d-835b-423d-8b1c-eb67b2318a92": {
 "company": "RTX",
@@ -17448,6 +17483,11 @@
 "company": "Microsoft",
 "first_seen": "2026-12-05",
 "title": "Software Engineer"
+},
+"8e0dafd5-3711-43fa-bbe8-8856ce9d0c60": {
+"company": "Starbucks",
+"first_seen": "2026-12-23",
+"title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering"
 },
 "8e0effa3-9d05-4f35-90c2-915a0ec52fe7": {
 "company": "NVIDIA",
@@ -19739,10 +19779,15 @@
 "first_seen": "2026-11-17",
 "title": "IT Back Office Co-op"
 },
+"9ffc26c3-757a-41ee-b07f-3e39bf41e984": {
+"company": "Chobani",
+"first_seen": "2026-12-23",
+"title": "Data Analytics Associate"
+},
 "_headers": {
-"bachelors": "2026-12-22",
+"bachelors": "2026-12-23",
 "grad": "2026-12-22",
-"newgrad": "2026-12-22"
+"newgrad": "2026-12-23"
 },
 "a007a1cd-613c-4053-8d3c-dcd4805d2bbc": {
 "company": "IDeaS",
@@ -19818,6 +19863,11 @@
 "company": "Motorola Solutions",
 "first_seen": "2026-12-13",
 "title": "Audio Software Engineering Intern"
+},
+"a0a02532-ec0f-424b-9525-a75261511079": {
+"company": "QuEra Computing",
+"first_seen": "2026-12-23",
+"title": "Applied AI Engineer Intern"
 },
 "a0b422cd-dc70-43c3-adaa-7870472fe1df": {
 "company": "ByteDance",
@@ -21424,6 +21474,11 @@
 "first_seen": "2026-12-13",
 "title": "Market Data and Product Value Intern"
 },
+"ad2b1131-c4ce-4633-a2a5-276399662127": {
+"company": "Walmart",
+"first_seen": "2026-12-23",
+"title": "Software Engineer 2"
+},
 "ad3343b8-c98c-4523-8ed8-70f2d7589491": {
 "company": "Hewlett Packard Enterprise",
 "first_seen": "2026-12-15",
@@ -22354,11 +22409,6 @@
 "first_seen": "2026-12-14",
 "title": "Legal AI Enablement Intern"
 },
-"b4491de9-ac4b-4bf6-9bfe-caf49b9c53a0": {
-"company": "Micron Technology",
-"first_seen": "2026-08-15",
-"title": "HBM Product Manager \u2013 New College Grad"
-},
 "b44be16e-b3b2-479a-9bfe-64543a7474ca": {
 "company": "Arch Capital Group",
 "first_seen": "2026-12-06",
@@ -22958,6 +23008,11 @@
 "company": "Twitch",
 "first_seen": "2026-10-23",
 "title": "Undergrad Software Engineer Intern"
+},
+"b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974": {
+"company": "Fortinet",
+"first_seen": "2026-12-23",
+"title": "Software Engineer"
 },
 "b8b0e684-6f34-44c2-ab88-4abfe4a5ff53": {
 "company": "University of Texas at Austin",
@@ -26644,11 +26699,6 @@
 "first_seen": "2026-11-17",
 "title": "Software Engineer 0 or 1"
 },
-"d6839a2c-d741-43a7-9dd1-16c93a091e96": {
-"company": "KLA",
-"first_seen": "2026-10-08",
-"title": "Applications Development Engineer Intern"
-},
 "d6849abb-e865-4cce-a9b9-a23021fc49f7": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -28374,6 +28424,11 @@
 "first_seen": "2026-11-21",
 "title": "Applied Science Intern - PhD"
 },
+"e58f8fc8-e366-46be-974e-5ba7ca773af2": {
+"company": "INNIO",
+"first_seen": "2026-12-23",
+"title": "Product Management Intern"
+},
 "e5b3e14d-c3ad-4946-ba43-d81148fc8179": {
 "company": "Smartsheet",
 "first_seen": "2026-12-08",
@@ -28488,6 +28543,11 @@
 "company": "ByteDance",
 "first_seen": "2026-08-15",
 "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark"
+},
+"e679ba09-13c0-4f48-846f-6f96bfa4b872": {
+"company": "Nowadays",
+"first_seen": "2026-12-23",
+"title": "Product Engineer Intern"
 },
 "e6830c63-857b-4f03-83ac-bb0149515d2d": {
 "company": "Tesla",
@@ -29398,6 +29458,11 @@
 "company": "Goldman Sachs",
 "first_seen": "2026-11-19",
 "title": "Summer Analyst Intern - Multiple Teams"
+},
+"ed86cfbf-d3f7-485a-bdf2-6e86427d28d3": {
+"company": "United Educators",
+"first_seen": "2026-12-23",
+"title": "Data Engineer Intern"
 },
 "ed9e210c-cd7d-439c-a71c-72609cf1bb48": {
 "company": "General Motors",
@@ -30869,6 +30934,11 @@
 "first_seen": "2026-11-13",
 "title": "Software Engineer Intern"
 },
+"f857f94a-8bfe-408c-9cf1-f827965c587d": {
+"company": "Dow Chemical Company",
+"first_seen": "2026-12-23",
+"title": "Associate Software Engineer"
+},
 "f85e3825-ee60-4f0f-8fca-cb96f23760d0": {
 "company": "Walmart",
 "first_seen": "2026-10-30",
@@ -31668,6 +31738,11 @@
 "company": "Clemson University",
 "first_seen": "2026-12-06",
 "title": "Laboratory Aide"
+},
+"fea0962a-f41a-4ce0-96bb-cba68396ff4b": {
+"company": "Consumer Direct Care Network",
+"first_seen": "2026-12-23",
+"title": "IT Data Engineer 1"
 },
 "feab8bd7-d5d9-47f8-9192-0c9ccd70d7d5": {
 "company": "Rubrik",
