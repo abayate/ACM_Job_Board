@@ -4,6 +4,11 @@
 "first_seen": "2026-12-05",
 "title": "Software Engineer Intern"
 },
+"0012ebb4-21fc-46e5-b98a-7ebae1bf63ec": {
+"company": "Sargent & Lundy",
+"first_seen": "2026-12-27",
+"title": "AI & Automation Intern"
+},
 "0018e54e-8fea-413e-b0c7-f710e971ebff": {
 "company": "Baird",
 "first_seen": "2026-12-13",
@@ -1658,6 +1663,11 @@
 "company": "Abundant",
 "first_seen": "2026-09-16",
 "title": "Research Intern Fellow"
+},
+"0c2d48c4-6980-4db5-8848-666f8c4d1ab9": {
+"company": "Sargent & Lundy",
+"first_seen": "2026-12-27",
+"title": "Software Engineer Intern - Summer 2027"
 },
 "0c31db02-1b9a-4cc0-81b4-25d414bc07db": {
 "company": "KLA Corporation",
@@ -10674,6 +10684,11 @@
 "first_seen": "2026-10-27",
 "title": "Graduate Engineer Intern - Software Development"
 },
+"51070415-df53-4c1a-b554-2ac4f948206b": {
+"company": "Skysong Innovations",
+"first_seen": "2026-12-27",
+"title": "Student Marketing Analyst"
+},
 "511e7c10-e092-4a5a-8187-fe5563536b99": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -11859,6 +11874,11 @@
 "first_seen": "2026-12-15",
 "title": "Business Management & Analytics Intern"
 },
+"5af562f0-6c01-44e2-8480-1f8bfb54acee": {
+"company": "Donald Danforth Plant Science Center",
+"first_seen": "2026-12-27",
+"title": "Data Scientist 1 - Research Software Developer"
+},
 "5afcd2c6-8348-4f54-9c9e-bbef77c02c74": {
 "company": "CAS",
 "first_seen": "2026-12-17",
@@ -11973,6 +11993,11 @@
 "company": "SpaceX",
 "first_seen": "2026-12-03",
 "title": "Software Engineer - Starlink Enterprise Products"
+},
+"5bf48af2-54e8-4c91-89ec-461dc8b549b3": {
+"company": "VSE Aviation",
+"first_seen": "2026-12-27",
+"title": "Data Management and Governance Intern"
 },
 "5bf725cd-3194-4b95-b38d-bdce71a7cf23": {
 "company": "Medline",
@@ -26533,11 +26558,6 @@
 "company": "Adobe",
 "first_seen": "2026-09-12",
 "title": "Machine Learning Engineer Intern"
-},
-"c7c17455-a74b-4c94-b5fd-3e46dc9867de": {
-"company": "Lyft",
-"first_seen": "2026-09-29",
-"title": "Applied Scientist Intern"
 },
 "c7dca39a-27ef-4e1d-a94e-b69ede82a562": {
 "company": "Domino Data Lab",
