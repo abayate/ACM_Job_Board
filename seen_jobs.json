@@ -6049,6 +6049,11 @@
 "first_seen": "2026-12-06",
 "title": "Payment Analytics Intern"
 },
+"2eba14bc-a17c-47e8-adb0-03cc1e684053": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Water Infrastructure Intern"
+},
 "2ebe6dc0-7a17-40c2-a840-c58c312185d9": {
 "company": "Amazon",
 "first_seen": "2026-11-18",
@@ -6373,6 +6378,11 @@
 "company": "Risepoint",
 "first_seen": "2026-09-30",
 "title": "Analytics Engineering Co-op"
+},
+"31577aec-b901-4276-9ac5-c2bbd6b81af3": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern - Operations Asset Management"
 },
 "3163c14a-7b55-40a3-b21d-2696e2c37cd5": {
 "company": "Normal Computing",
@@ -6703,6 +6713,11 @@
 "company": "Huntington Bancshares",
 "first_seen": "2026-12-04",
 "title": "Technology Delivery Analyst"
+},
+"3412319c-9c56-4b35-8b4a-d636b3b258b0": {
+"company": "AO Globe Life",
+"first_seen": "2026-12-30",
+"title": "Business Insights Assistant \u2013 Entry Level - Start Your Career"
 },
 "341ad57c-d6c1-47e3-97ae-3056b177f31e": {
 "company": "Courier Health",
@@ -7748,6 +7763,11 @@
 "company": "Aflac",
 "first_seen": "2026-12-23",
 "title": "IT Data Engineer 1 - AI/LLM"
+},
+"3bc85f27-175b-4124-b872-5e256d14fb12": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Facilities Asset Data Analytics Intern"
 },
 "3bc9b0e2-14d8-4e68-b7db-6c97a1ce1f77": {
 "company": "MIT Lincoln Laboratory",
@@ -12534,11 +12554,6 @@
 "first_seen": "2026-12-25",
 "title": "GIS Technician 1"
 },
-"60ba5d46-1da9-4411-9d8c-797c4a1811f2": {
-"company": "Goldman Sachs",
-"first_seen": "2026-11-11",
-"title": "Software Engineer - Software Engineering"
-},
 "60bc5727-fff7-47f4-b274-560b8f01ca50": {
 "company": "CDPHP",
 "first_seen": "2026-12-22",
@@ -13179,11 +13194,6 @@
 "first_seen": "2026-11-28",
 "title": "Summer Intern - Digital Solutions"
 },
-"65849b96-f8c1-491c-a19f-a23719bc19ce": {
-"company": "BAE Systems",
-"first_seen": "2026-08-15",
-"title": "Entry Level Software Engineer"
-},
 "65a0d4c0-4089-4637-8174-d95fc4813de1": {
 "company": "Envita Solutions",
 "first_seen": "2026-12-18",
@@ -13768,6 +13778,11 @@
 "company": "Q2",
 "first_seen": "2026-12-19",
 "title": "Software Engineer"
+},
+"6ac2e364-495e-444e-af86-7251d6903028": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Water Infrastructure Intern - Water Infrastructure"
 },
 "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7": {
 "company": "Interactive Brokers",
@@ -15168,6 +15183,11 @@
 "company": "Hermeus",
 "first_seen": "2026-09-12",
 "title": "Software Engineer Intern - Command & Control"
+},
+"750e8bc9-7be9-4d74-8242-33786ffcf37e": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern - Pumping Data Analytics"
 },
 "751f0444-8e70-4640-9214-d051de606cdb": {
 "company": "Calamos Investments",
@@ -17044,6 +17064,11 @@
 "first_seen": "2026-09-22",
 "title": "Software Engineer Intern - Digital Product: Software Engineering"
 },
+"837e82aa-937b-4c69-b939-eac8bf2ab8de": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "GIS Intern - GIS"
+},
 "837f942e-61d6-40e0-82c6-fc70ed62102c": {
 "company": "Internet Brands",
 "first_seen": "2026-12-11",
@@ -18498,6 +18523,11 @@
 "company": "TikTok",
 "first_seen": "2026-12-05",
 "title": "Backend Software Engineer Graduate - Digital Content Center"
+},
+"8d9f37dc-7e91-4b54-8583-f266af7d0c8a": {
+"company": "TikTok",
+"first_seen": "2026-12-30",
+"title": "Research Engineer - Agentic Video Editing"
 },
 "8da2e2ad-a304-40bd-a173-2f3a020dd8da": {
 "company": "The State Bar of California",
@@ -21035,7 +21065,7 @@
 "title": "Data Analytics Associate"
 },
 "_headers": {
-"bachelors": "2026-12-29",
+"bachelors": "2026-12-30",
 "grad": "2026-12-28",
 "newgrad": "2026-12-29"
 },
@@ -23048,6 +23078,11 @@
 "company": "Sterling Computers",
 "first_seen": "2026-12-25",
 "title": "Backend ML Engineer"
+},
+"aea92f4c-4c69-49be-a96f-50e58ee457c0": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern - Innovation"
 },
 "aeb26266-97f2-4d2b-a7fb-03d7d6fbfa38": {
 "company": "BNY",
@@ -25514,6 +25549,11 @@
 "first_seen": "2026-08-15",
 "title": "Product Management Intern - Global Merchant & Network Services"
 },
+"c08c4d5c-0487-4b0f-9829-6851e062f4b9": {
+"company": "Innodata",
+"first_seen": "2026-12-30",
+"title": "GIS Specialist - Agriculture, Project Based"
+},
 "c08ecf7c-eb88-4543-842e-7c86506772c7": {
 "company": "KLA",
 "first_seen": "2026-12-06",
@@ -27069,6 +27109,11 @@
 "first_seen": "2026-08-15",
 "title": "AI/ML Engineer Intern"
 },
+"ccbc5d59-f5e1-4be6-865c-dab6312da062": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Water Infrastructure Intern"
+},
 "cccedc78-108f-45ce-99bc-9c59c9c96887": {
 "company": "Brillient Corporation",
 "first_seen": "2026-12-26",
@@ -28613,6 +28658,11 @@
 "company": "Vallourec",
 "first_seen": "2026-12-22",
 "title": "Supply Chain Planning & Business Intelligence Intern"
+},
+"d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Engineering and Technical Services Planning Intern - Multiple Teams"
 },
 "d7f1b24a-b651-4239-81a5-05805190a745": {
 "company": "TikTok",
@@ -30464,6 +30514,11 @@
 "first_seen": "2026-12-24",
 "title": "Performance Analytics Intern"
 },
+"e76090c7-3be4-4d0d-99ec-6ce33ae26e5b": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Water Infrastructure Intern"
+},
 "e764c6d5-8016-405f-9cf4-3ab1d55828be": {
 "company": "Waymo",
 "first_seen": "2026-09-22",
@@ -31659,6 +31714,11 @@
 "first_seen": "2026-08-15",
 "title": "Research Scientist - LLM"
 },
+"efdea02d-84a8-4ce8-b797-d95402a2a647": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern Project Management Information Systems Analyst"
+},
 "efdff497-c138-4ca7-89e4-61a5826757a9": {
 "company": "HighTower Advisors",
 "first_seen": "2026-12-14",
@@ -32669,6 +32729,11 @@
 "first_seen": "2026-12-05",
 "title": "Product Operations Intern - Apps and API"
 },
+"f72b8eb1-f835-4320-8b01-3ef8c671267c": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern - IT-Data and Analytics"
+},
 "f72f404c-9070-42e6-b1a1-8d76ea76bb8b": {
 "company": "NextToken",
 "first_seen": "2026-10-31",
@@ -32678,6 +32743,11 @@
 "company": "Muon Space",
 "first_seen": "2026-11-13",
 "title": "Software Engineer Intern - Information Systems"
+},
+"f7389db5-8117-42b6-bd4a-c2e7b57c2f85": {
+"company": "DC Water",
+"first_seen": "2026-12-30",
+"title": "Summer Intern - LFDC Inventory Data"
 },
 "f73cca89-9c40-48ab-8aa4-7b5236ab70b5": {
 "company": "CenturyLink",
