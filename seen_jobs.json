@@ -1479,6 +1479,11 @@
 "first_seen": "2026-12-02",
 "title": "Software Engineer Intern"
 },
+"0a47b375-9aec-49a6-a569-720296f7b702": {
+"company": "Microsoft",
+"first_seen": "2026-12-31",
+"title": "Research Intern - Azure Research, Systems"
+},
 "0a4c13d6-db35-49a3-a020-094c0740dc24": {
 "company": "Amentum",
 "first_seen": "2026-12-17",
@@ -1528,6 +1533,11 @@
 "company": "The Allen Institute for AI",
 "first_seen": "2026-10-17",
 "title": "Predoctoral Young Investigator - Open Ecosystem"
+},
+"0a849048-3b88-4b87-9328-eee279e53d5d": {
+"company": "Mayo Clinic",
+"first_seen": "2026-12-31",
+"title": "Computational Pathology and AI Intern"
 },
 "0a8fac2b-a162-4852-a387-bb6d8ee58bd7": {
 "company": "APEX Analytix",
@@ -2109,6 +2119,11 @@
 "first_seen": "2026-12-27",
 "title": "Summer Research Program Intern - Advanced Quantum Technologies Group"
 },
+"0f4e0eaf-020c-465c-b7e3-118e39a53384": {
+"company": "Northwestern Mutual",
+"first_seen": "2026-12-31",
+"title": "Data Engineer 1"
+},
 "0f508dac-2b10-4bf1-a133-f9e01c873a14": {
 "company": "Analog Devices",
 "first_seen": "2026-11-10",
@@ -2679,6 +2694,11 @@
 "first_seen": "2026-12-27",
 "title": "Machine Learning Co-op - Spring 2027"
 },
+"1457a02c-1772-4874-861c-89d16e371539": {
+"company": "Samsung Research America",
+"first_seen": "2026-12-31",
+"title": "Information-Theoretic Foundations of On-Device Intelligence Intern"
+},
 "146560a0-ab5f-40a4-b7b6-15892b8682f9": {
 "company": "Intelliguard",
 "first_seen": "2026-12-09",
@@ -2838,6 +2858,11 @@
 "company": "Marcus Thomas",
 "first_seen": "2026-12-03",
 "title": "Associate Data Engineer"
+},
+"153b89f0-693d-4f1e-89eb-828dfb0f7f5d": {
+"company": "Overwatch Imaging",
+"first_seen": "2026-12-31",
+"title": "Computer Vision Intern - Computer Vision/AI"
 },
 "154ef165-890c-4132-a043-bafe271182da": {
 "company": "Mitsubishi Electric Research Laboratories",
@@ -6719,6 +6744,11 @@
 "first_seen": "2026-12-21",
 "title": "Software Developer - 2027 Leadership Development Program"
 },
+"3323a04b-d78e-4fcf-b2b3-fdeec81e0569": {
+"company": "Synopsys",
+"first_seen": "2026-12-31",
+"title": "Technical-Engineering Intern"
+},
 "333aa74d-b39a-4bd9-9659-8f03d7a969fb": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -7713,11 +7743,6 @@
 "company": "Mitsubishi Electric Research Laboratories",
 "first_seen": "2026-12-26",
 "title": "Neural Spatial Audio Processing Intern"
-},
-"3aeefd27-c376-404f-8076-24e4b91e08da": {
-"company": "PJT Partners",
-"first_seen": "2026-08-15",
-"title": "Business Intelligence Analyst - DealCloud"
 },
 "3af28979-c714-46a6-9b74-9b6c134c83d9": {
 "company": "Los Angeles Capital",
@@ -9204,6 +9229,11 @@
 "first_seen": "2026-10-09",
 "title": "Research Intern - Spatial Intelligence"
 },
+"4542af03-756b-4a6a-bc2c-1d4e6b4c964d": {
+"company": "TikTok",
+"first_seen": "2026-12-31",
+"title": "Product Manager - AI Agents & Creator Matchmaking"
+},
 "4543b576-50c9-46be-aa59-39507b658fd6": {
 "company": "Resurgent Capital Services",
 "first_seen": "2026-11-28",
@@ -10504,6 +10534,11 @@
 "first_seen": "2026-11-26",
 "title": "Data Science Intern"
 },
+"4ffc06ee-80d7-4698-aec2-949646b0499a": {
+"company": "Samsung Research America",
+"first_seen": "2026-12-31",
+"title": "Summer Intern - AI Wireless Research"
+},
 "500544a0-5e40-4c78-9e28-20241ad2b556": {
 "company": "Stellantis",
 "first_seen": "2026-12-26",
@@ -11488,6 +11523,11 @@
 "company": "MIT Lincoln Laboratory",
 "first_seen": "2026-12-27",
 "title": "Systems Analyst - Assistant Staff"
+},
+"57e1cb46-bc10-4cc6-88e0-851a4f8068de": {
+"company": "Great West Casualty Company",
+"first_seen": "2026-12-31",
+"title": "Data Science Intern"
 },
 "57f48db6-2a88-4819-a0bc-f9b3155bf926": {
 "company": "General Dynamics Mission Systems",
@@ -19504,6 +19544,11 @@
 "first_seen": "2026-08-15",
 "title": "PLM Analyst / Spare Parts Coordinator"
 },
+"93639a2f-fa8a-4b59-bf8f-2a2af24a68d7": {
+"company": "Greenheck Group",
+"first_seen": "2026-12-31",
+"title": "Product Application Engineer Co-op"
+},
 "93653740-1b17-4398-9636-83230c035a55": {
 "company": "General Translation",
 "first_seen": "2026-11-10",
@@ -20153,6 +20198,11 @@
 "company": "Lumentum",
 "first_seen": "2026-11-23",
 "title": "Data Science & Analytics Intern"
+},
+"98801d75-880d-40d0-b38d-3e2e373544cb": {
+"company": "Synopsys",
+"first_seen": "2026-12-31",
+"title": "Technical-Engineering Intern"
 },
 "9882c730-e43c-4583-a51f-8030dea79044": {
 "company": "Elevance Health",
@@ -21256,7 +21306,7 @@
 },
 "_headers": {
 "bachelors": "2026-12-31",
-"grad": "2026-12-30",
+"grad": "2026-12-31",
 "newgrad": "2026-12-31"
 },
 "a0030e83-7a11-4708-b071-1865deeeb3b6": {
@@ -21808,11 +21858,6 @@
 "company": "Moloco",
 "first_seen": "2026-12-06",
 "title": "Machine Learning Engineer Intern"
-},
-"a43681bf-8c34-45b6-b4e2-2a15f57ba4a7": {
-"company": "Fort Bend County",
-"first_seen": "2026-11-14",
-"title": "Web Developer - Web Development - Information Technology"
 },
 "a4396e82-b740-45d4-b2ae-a3818521c84a": {
 "company": "Southern Star Central Gas Pipeline",
@@ -23473,6 +23518,11 @@
 "company": "Amazon",
 "first_seen": "2026-12-19",
 "title": "Junior Software Development Engineer Intern"
+},
+"aff3ad44-03b7-4213-8f56-34c08561c939": {
+"company": "Hypertherm Associates",
+"first_seen": "2026-12-31",
+"title": "Product Marketing Co-op Intern - Laser Business"
 },
 "aff4fc5b-ba2c-4d64-ad10-c2a54e504b51": {
 "company": "Lila Sciences",
@@ -33018,6 +33068,11 @@
 "company": "CenturyLink",
 "first_seen": "2026-12-21",
 "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping"
+},
+"f7487d0b-6f1f-4df8-ae6c-3f999309caae": {
+"company": "Empower",
+"first_seen": "2026-12-31",
+"title": "Data Scientist Intern"
 },
 "f74e8641-8f84-4868-a3c2-04dc73eff8a9": {
 "company": "GlobalFoundries",
