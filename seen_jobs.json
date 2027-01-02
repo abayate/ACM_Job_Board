@@ -6264,11 +6264,6 @@
 "first_seen": "2026-12-02",
 "title": "Software Engineer Intern"
 },
-"2fcb364d-58a6-476c-9c1a-05168f837913": {
-"company": "Multiply Labs",
-"first_seen": "2026-10-23",
-"title": "Software Intern"
-},
 "2fcdc059-c4b2-417a-a22c-e3d03670e0b1": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -16964,6 +16959,11 @@
 "first_seen": "2026-11-04",
 "title": "Machine Learning Engineer Co-op Intern"
 },
+"822b37cc-a0a6-437f-94cb-e1d7221ab0e9": {
+"company": "Lucid Computing",
+"first_seen": "2027-01-02",
+"title": "Member of Technical Staff"
+},
 "823dc91a-f895-469a-b516-b3be2e1894e7": {
 "company": "TikTok",
 "first_seen": "2026-12-05",
@@ -21150,7 +21150,7 @@
 "title": "Data Analytics Associate"
 },
 "_headers": {
-"bachelors": "2027-01-01",
+"bachelors": "2027-01-02",
 "grad": "2027-01-01",
 "newgrad": "2027-01-01"
 },
@@ -24734,6 +24734,11 @@
 "first_seen": "2026-11-19",
 "title": "Research Intern - Self-Improving & Secure AI Agents"
 },
+"ba08cf53-e50c-4428-95e0-c01382f86415": {
+"company": "WoodmenLife",
+"first_seen": "2027-01-02",
+"title": "Product Owner Intern"
+},
 "ba0eee63-4864-48fc-9f54-502941a6ee33": {
 "company": "Regeneron Pharmaceuticals",
 "first_seen": "2026-12-26",
@@ -25863,6 +25868,11 @@
 "company": "Salesforce",
 "first_seen": "2026-11-11",
 "title": "Software Engineering AMTS New Grad"
+},
+"c2785b3c-760f-4e24-a3bc-e7dc1a90638f": {
+"company": "WoodmenLife",
+"first_seen": "2027-01-02",
+"title": "Software Engineer Intern"
 },
 "c2791fe4-86ce-49a0-bf10-22f6b2324d23": {
 "company": "Beech-Nut Nutrition Company",
